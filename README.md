@@ -1,6 +1,6 @@
 # Hi, I'm Diksha Berar! 👋
 
-🎓 BCA Final Year @ CDLU Sirsa, Haryana
+🎓 CU
 🤖 AI & Cybersecurity Enthusiast  
 🐍 Python Developer
 📊 Data Analytics | IPL Dashboard Builder
